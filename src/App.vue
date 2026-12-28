@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import demoView from "./component/1.1props_father.vue"
+import demoView from "./component/2.1emits_father.vue"
 </script>
 
 <template>
