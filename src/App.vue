@@ -1,9 +1,7 @@
 <script setup lang="ts">
-import demoView from "./component/6.sender.vue"
-import demoView2 from "./component/6.1reciever.vue"
+import demoView from "@/component/7.父组件中转_father.vue"
 </script>
 
 <template>
   <demoView />
-  <demo-view2/>
 </template>
