@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import demoView from "@/component/7.父组件中转_father.vue"
+import demoView from "@/component/8._father.vue"
 </script>
 
 <template>
